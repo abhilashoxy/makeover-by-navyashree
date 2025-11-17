@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MakeoverByNavyashree | Bridal & Party Makeup Artist</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Basic SEO -->
+  <meta name="description"
+        content="MakeoverByNavyashree - Professional bridal, party, HD and occasion makeup artist. Booking for weddings, receptions, photoshoots and special events." />
+  <meta name="keywords"
+        content="makeup artist, bridal makeup, party makeup, HD makeup, makeover, wedding makeup, Bangalore makeup artist" />
+  <meta name="author" content="MakeoverByNavyashree" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="MakeoverByNavyashree | Bridal & Party Makeup Artist" />
+  <meta property="og:description"
+        content="Bridal, party & HD makeovers for your special day. Book your slot with MakeoverByNavyashree." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.yourdomain.com" />
+  <meta property="og:image" content="https://www.yourdomain.com/images/cover-makeup.jpg" />
+
+  <!-- Favicon (optional) -->
+  <!-- <link rel="icon" type="image/png" href="images/favicon.png" /> -->
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Simple inline styles (you can move to styles.css later) -->
+  <style>
+    :root {
+      --primary: #7c3aed;      /* purple */
+      --primary-soft: #f5f3ff; /* very light lavender */
+      --primary-dark: #5b21b6;
+      --bg: #ffffff;
+      --text-main: #111827;
+      --text-muted: #6b7280;
+      --border-soft: #e5e7eb;
+    }
+
+    body {
+      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #faf5ff;
+      color: var(--text-main);
+      scroll-behavior: smooth;
+    }
+
+    .navbar {
+      background: #ffffff;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+    }
+    .navbar-brand {
+      font-family: "Playfair Display", serif;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      color: var(--primary-dark) !important;
+    }
+    .nav-link {
+      color: var(--text-main) !important;
+      font-size: 0.95rem;
+    }
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--primary-dark) !important;
+    }
+    .btn-primary-custom {
+      background: linear-gradient(135deg, var(--primary), #a855f7);
+      border: none;
+      border-radius: 999px;
+      padding: 0.7rem 1.6rem;
+      color: #ffffff;
+      font-weight: 500;
+      box-shadow: 0 10px 22px rgba(124, 58, 237, 0.35);
+    }
+    .btn-primary-custom:hover {
+      background: linear-gradient(135deg, var(--primary-dark), #9333ea);
+      color: #ffffff;
+    }
+    .btn-outline-custom {
+      border-radius: 999px;
+      padding: 0.7rem 1.6rem;
+      border: 1px solid var(--primary);
+      color: var(--primary-dark);
+      background-color: transparent;
+    }
+    .btn-outline-custom:hover {
+      background-color: var(--primary-soft);
+      color: var(--primary-dark);
+    }
+
+    section {
+      padding-top: 80px;
+      padding-bottom: 80px;
+    }
+
+    /* Hero */
+    #home {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: radial-gradient(circle at top left, #f5f3ff 0, #ffffff 60%);
+    }
+    .hero-title {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(2.4rem, 4vw, 3.2rem);
+      font-weight: 600;
+      color: #1f2933;
+    }
+    .hero-subtitle {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.25rem 0.9rem;
+      border-radius: 999px;
+      background: #fdf2ff;
+      border: 1px solid #f3e8ff;
+      font-size: 0.8rem;
+      color: #7c3aed;
+      margin-bottom: 0.75rem;
+    }
+
+    /* Section headings */
+    .section-title {
+      font-family: "Playfair Display", serif;
+      font-weight: 600;
+      font-size: 2rem;
+      color: #1f2933;
+    }
+    .section-subtitle {
+      color: var(--text-muted);
+      max-width: 600px;
+    }
+
+    /* Cards & blocks */
+    .card-soft {
+      border-radius: 1.2rem;
+      border: 1px solid var(--border-soft);
+      background: #ffffff;
+      padding: 1.5rem;
+      height: 100%;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.04);
+      transition: all 0.2s ease;
+    }
+    .card-soft:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 36px rgba(15, 23, 42, 0.08);
+      border-color: #ddd6fe;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background-color: var(--primary-soft);
+      color: var(--primary-dark);
+      margin-right: 0.25rem;
+      margin-bottom: 0.25rem;
+    }
+
+    /* Portfolio grid */
+    .portfolio-img {
+      width: 100%;
+      border-radius: 1rem;
+      object-fit: cover;
+      height: 260px;
+    }
+
+    /* Before / After */
+    .before-after-img {
+      width: 100%;
+      border-radius: 1rem;
+      object-fit: cover;
+      height: 260px;
+    }
+
+    /* Reviews */
+    .review-name {
+      font-weight: 600;
+      margin-bottom: 0;
+    }
+    .review-rating {
+      color: #facc15;
+      font-size: 0.9rem;
+    }
+
+    /* FAQ */
+    .accordion-button:not(.collapsed) {
+      color: var(--primary-dark);
+      background-color: #f5f3ff;
+    }
+
+    /* Contact / Booking */
+    .contact-bg {
+      background-color: #f5f3ff;
+    }
+
+    /* Floating WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      width: 56px;
+      height: 56px;
+      bottom: 24px;
+      right: 24px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 26px;
+      z-index: 999;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+    }
+    .whatsapp-float:hover {
+      background-color: #1ebe57;
+      color: #ffffff;
+    }
+
+    footer {
+      background: #ffffff;
+      border-top: 1px solid var(--border-soft);
+      padding: 16px 0;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 767.98px) {
+      section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">MakeoverByNavyashree</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav" aria-controls="navbarNav"
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav align-items-lg-center">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#packages">Packages</a></li>
+        <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">FAQs</a></li>
+        <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+          <a href="#booking" class="btn btn-sm btn-primary-custom">
+            Book an Appointment
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero / Home -->
+<section id="home">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-6">
+        <span class="hero-badge">
+          ✨ Luxury bridal & party makeovers · By appointment only
+        </span>
+        <h1 class="hero-title">
+          Flawless Makeovers<br />for Your Special Day
+        </h1>
+        <p class="hero-subtitle mt-3">
+          Hi, I’m <strong>Navyashree</strong> — a professional makeup artist
+          specialising in <strong>bridal, party, HD and occasion makeovers</strong>.
+          I create looks that enhance your natural features and stay fresh all day.
+        </p>
+        <div class="mt-4 d-flex flex-wrap gap-3">
+          <a href="#booking" class="btn btn-primary-custom">
+            Book Your Slot
+          </a>
+          <a href="https://wa.me/91XXXXXXXXXX?text=Hi,%20I%20want%20to%20book%20a%20makeup%20appointment"
+             class="btn btn-outline-custom" target="_blank" rel="noreferrer">
+            <i class="fa-brands fa-whatsapp me-2"></i>WhatsApp Me
+          </a>
+        </div>
+        <p class="mt-3 small text-muted">
+          Serving brides & clients in <strong>Your City / Area</strong>. 
+          Advance booking recommended for weddings & peak season dates.
+        </p>
+      </div>
+      <div class="col-lg-6">
+        <!-- Hero Image Placeholder -->
+        <div class="card-soft">
+          <img src="images/hero-makeup.jpg" alt="Bridal Makeup"
+               class="img-fluid rounded-4" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-5">
+        <img src="images/about-makeup-artist.jpg"
+             alt="Makeup Artist Navyashree" class="img-fluid rounded-4" />
+      </div>
+      <div class="col-lg-7">
+        <h2 class="section-title mb-3">About Me</h2>
+        <p class="section-subtitle">
+          I’m <strong>Navyashree</strong>, a professional makeup artist with a passion
+          for creating elegant and camera-ready looks for brides and clients.
+        </p>
+        <p class="mb-2">
+          From intimate functions to grand weddings, I focus on understanding your
+          personal style and comfort, and then designing a look that feels like
+          the best version of you — not a different person.
+        </p>
+        <p class="mb-3">
+          I work with high-quality, long-lasting products suitable for Indian skin
+          tones and ensure your makeup looks stunning in-person, in photos, and on video.
+        </p>
+        <div class="d-flex flex-wrap gap-2">
+          <span class="tag">Bridal Makeovers</span>
+          <span class="tag">HD & Long-wear Makeup</span>
+          <span class="tag">Party & Reception Looks</span>
+          <span class="tag">Engagement & Photoshoot</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Services</h2>
+      <p class="section-subtitle mx-auto">
+        Choose from a range of professional makeup services tailored
+        for different occasions, skin types and comfort levels.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card-soft">
+          <h5 class="mb-2">Bridal Makeup</h5>
+          <p class="text-muted small mb-2">
+            Complete bridal look including base, eyes, lips, hairstyle and draping.
+          </p>
+          <p class="small text-muted mb-1">Ideal for: Wedding day</p>
+          <span class="tag">Long-wear</span>
+          <span class="tag">Traditional / Contemporary</span>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card-soft">
+          <h5 class="mb-2">Engagement / Reception</h5>
+          <p class="text-muted small mb-2">
+            Glam yet comfortable looks for receptions, engagements and sangeet nights.
+          </p>
+          <p class="small text-muted mb-1">Ideal for: Pre & post wedding events</p>
+          <span class="tag">Soft glam</span>
+          <span class="tag">HD friendly</span>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card-soft">
+          <h5 class="mb-2">Party & Occasion Makeup</h5>
+          <p class="text-muted small mb-2">
+            Get party-ready for festivals, birthdays, office events and special evenings.
+          </p>
+          <p class="small text-muted mb-1">Ideal for: Parties & functions</p>
+          <span class="tag">Quick appointments</span>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card-soft">
+          <h5 class="mb-2">HD Makeup</h5>
+          <p class="text-muted small mb-2">
+            High-definition makeup that looks flawless under studio lights and cameras.
+          </p>
+          <p class="small text-muted mb-1">Ideal for: Photoshoots, reels, videos</p>
+          <span class="tag">Camera-ready</span>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card-soft">
+          <h5 class="mb-2">Makeup for Photoshoots</h5>
+          <p class="text-muted small mb-2">
+            Perfect for maternity, pre-wedding, portfolio and fashion shoots.
+          </p>
+          <span class="tag">Outdoor friendly</span>
+          <span class="tag">Durable</span>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card-soft">
+          <h5 class="mb-2">Custom Packages</h5>
+          <p class="text-muted small mb-2">
+            Tailored combinations for multi-day functions, group bookings and more.
+          </p>
+          <span class="tag">Bridal + Family</span>
+          <span class="tag">Customisable</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Packages -->
+<section id="packages">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Packages</h2>
+      <p class="section-subtitle mx-auto">
+        You can customise packages based on number of events, looks and locations.
+        Final pricing will be shared after understanding your requirement.
+      </p>
+    </div>
+
+    <!-- Example structure – you can update prices later -->
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card-soft">
+          <h5 class="mb-2">Bridal Essentials</h5>
+          <p class="text-muted small mb-2">Includes wedding day bridal makeup & hairstyle.</p>
+          <ul class="small text-muted mb-3">
+            <li>1 Bridal makeup</li>
+            <li>Hairstyle & draping</li>
+            <li>Basic touch-up kit</li>
+          </ul>
+          <p class="fw-semibold mb-1">Price: To be discussed</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-soft">
+          <h5 class="mb-2">Bridal + Reception</h5>
+          <p class="text-muted small mb-2">Perfect for 2-day celebrations.</p>
+          <ul class="small text-muted mb-3">
+            <li>Bridal makeup (wedding)</li>
+            <li>Reception / engagement look</li>
+            <li>Hairstyles & draping both days</li>
+          </ul>
+          <p class="fw-semibold mb-1">Price: To be discussed</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-soft">
+          <h5 class="mb-2">Family & Group</h5>
+          <p class="text-muted small mb-2">Special pricing for family members & group bookings.</p>
+          <ul class="small text-muted mb-3">
+            <li>Bridal + mother/sister</li>
+            <li>Party looks for 3–5 people</li>
+          </ul>
+          <p class="fw-semibold mb-1">Price: To be discussed</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio -->
+<section id="portfolio">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Portfolio</h2>
+      <p class="section-subtitle mx-auto">
+        A glimpse of the brides and clients I’ve worked with. 
+        (You can replace these placeholders with your real photos.)
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <img src="images/portfolio1.jpg" alt="Bridal Look 1" class="portfolio-img" />
+      </div>
+      <div class="col-md-4">
+        <img src="images/portfolio2.jpg" alt="Bridal Look 2" class="portfolio-img" />
+      </div>
+      <div class="col-md-4">
+        <img src="images/portfolio3.jpg" alt="Party Look" class="portfolio-img" />
+      </div>
+      <!-- Add more rows as needed -->
+    </div>
+
+    <!-- Instagram feed placeholder -->
+    <div class="mt-5 text-center">
+      <p class="small text-muted mb-2">Follow my work on Instagram</p>
+      <a href="https://www.instagram.com/yourhandle" target="_blank" class="btn btn-outline-custom">
+        <i class="fa-brands fa-instagram me-2"></i>View Instagram Gallery
+      </a>
+      <!-- Later: embed Insta feed plugin here -->
+    </div>
+  </div>
+</section>
+
+<!-- Before / After -->
+<section id="before-after">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Before & After</h2>
+      <p class="section-subtitle mx-auto">
+        Subtle yet impactful transformations that highlight your natural features.
+      </p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <h6 class="mb-2">Before</h6>
+        <img src="images/before1.jpg" alt="Before Makeup" class="before-after-img" />
+      </div>
+      <div class="col-md-6">
+        <h6 class="mb-2">After</h6>
+        <img src="images/after1.jpg" alt="After Makeup" class="before-after-img" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section id="reviews">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Client Reviews</h2>
+      <p class="section-subtitle mx-auto">
+        Honest feedback from brides and clients I’ve worked with.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card-soft">
+          <p class="review-rating mb-1">
+            ★★★★★
+          </p>
+          <p class="small text-muted">
+            “My bridal look was exactly how I imagined — elegant and long-lasting.
+            Got so many compliments!”
+          </p>
+          <p class="review-name">– Client Name</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card-soft">
+          <p class="review-rating mb-1">
+            ★★★★★
+          </p>
+          <p class="small text-muted">
+            “She listened patiently to what I wanted and created a look that suited my face & outfit perfectly.”
+          </p>
+          <p class="review-name">– Client Name</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card-soft">
+          <p class="review-rating mb-1">
+            ★★★★★
+          </p>
+          <p class="small text-muted">
+            “Very professional, on-time and the makeup stayed intact even in outdoor heat.”
+          </p>
+          <p class="review-name">– Client Name</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Google Reviews placeholder -->
+    <div class="mt-4 text-center small text-muted">
+      <!-- Later: embed Google Reviews widget here -->
+      Google reviews integration can be added here.
+    </div>
+  </div>
+</section>
+
+<!-- FAQs -->
+<section id="faq">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">FAQs</h2>
+      <p class="section-subtitle mx-auto">
+        Common questions clients ask before booking.
+      </p>
+    </div>
+
+    <div class="accordion" id="faqAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq1">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">
+            How early should I book for my wedding date?
+          </button>
+        </h2>
+        <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="faq1">
+          <div class="accordion-body small text-muted">
+            For bridal bookings, it’s best to block your date at least 1–3 months in advance,
+            especially during peak wedding seasons.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq2">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+            Do you travel to the venue?
+          </button>
+        </h2>
+        <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="faq2">
+          <div class="accordion-body small text-muted">
+            Yes, I do travel to venues. Travel charges may apply based on distance and timing.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq3">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+            What products do you use?
+          </button>
+        </h2>
+        <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="faq3">
+          <div class="accordion-body small text-muted">
+            I use trusted, high-quality brands suitable for different skin types and tones.
+            Product selection depends on your skin type, occasion and look.
+          </div>
+        </div>
+      </div>
+
+      <!-- Add more FAQ items as needed -->
+    </div>
+  </div>
+</section>
+
+<!-- Booking + Contact -->
+<section id="booking" class="contact-bg">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="card-soft">
+          <h2 class="section-title mb-2">Booking & Enquiry Form</h2>
+          <p class="section-subtitle">
+            Share your event details and I’ll get back with availability, suggestions and pricing.
+          </p>
+
+          <form action="https://formspree.io/f/your-form-id" method="POST" class="mt-3">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label small">Your Name</label>
+                <input type="text" name="name" class="form-control" required placeholder="Full Name" />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small">WhatsApp Number</label>
+                <input type="tel" name="whatsapp" class="form-control" required placeholder="+91..." />
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label small">Event Date</label>
+                <input type="date" name="event_date" class="form-control" required />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small">Event Type</label>
+                <select name="event_type" class="form-select" required>
+                  <option value="">Select</option>
+                  <option>Bridal / Wedding</option>
+                  <option>Reception</option>
+                  <option>Engagement</option>
+                  <option>Party / Occasion</option>
+                  <option>Photoshoot</option>
+                  <option>Other</option>
+                </select>
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label small">Location / Venue</label>
+                <input type="text" name="venue" class="form-control" placeholder="City / Area / Venue name" />
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label small">Number of People</label>
+                <input type="number" name="people" class="form-control" min="1" placeholder="e.g. Bride + 2" />
+              </div>
+
+              <div class="col-12">
+                <label class="form-label small">Services Required</label>
+                <textarea name="services" class="form-control" rows="3"
+                          placeholder="Bridal, reception, party makeup, family members, etc." required></textarea>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label small">Additional Details / Budget (Optional)</label>
+                <textarea name="details" class="form-control" rows="3"
+                          placeholder="Any reference looks, skin concerns, timing, approximate budget, etc."></textarea>
+              </div>
+
+              <div class="col-12">
+                <p class="small text-muted mb-1">
+                  I focus only on makeup bookings. <strong>I am not hiring and do not accept job applications through this form.</strong>
+                </p>
+              </div>
+
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary-custom w-100">
+                  Submit Enquiry
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <!-- Later: embed booking calendar / payment link here -->
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="card-soft h-100">
+          <h5 class="mb-3">Direct Contact</h5>
+          <p class="small text-muted mb-2">
+            For quick enquiries & date availability, WhatsApp is the fastest way to reach me.
+          </p>
+          <p class="mb-2 small">
+            <i class="fa-brands fa-whatsapp me-2" style="color:#25D366;"></i>
+            <strong>WhatsApp:</strong> <a href="https://wa.me/91XXXXXXXXXX"
+                                         target="_blank" class="text-decoration-none">+91-XXXXXXXXXX</a>
+          </p>
+          <p class="mb-2 small">
+            <i class="fa-solid fa-phone me-2"></i>
+            <strong>Call (if urgent):</strong> +91-XXXXXXXXXX
+          </p>
+          <p class="mb-2 small">
+            <i class="fa-solid fa-envelope me-2"></i>
+            <strong>Email:</strong> yourmail@example.com
+          </p>
+          <p class="mb-2 small">
+            <i class="fa-solid fa-location-dot me-2"></i>
+            <strong>Based in:</strong> Your City / Area
+          </p>
+          <p class="mb-2 small">
+            <i class="fa-brands fa-instagram me-2" style="color:#E1306C;"></i>
+            <strong>Instagram:</strong> <a href="https://www.instagram.com/yourhandle"
+                                           target="_blank" class="text-decoration-none">@yourhandle</a>
+          </p>
+          <p class="small text-muted mt-3 mb-0">
+            Please note: Bookings are confirmed only after advance payment and confirmation message.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+  <div class="container">
+    © <span id="year"></span> MakeoverByNavyashree · Bridal & Party Makeup Artist
+  </div>
+</footer>
+
+<!-- Floating WhatsApp button -->
+<a href="https://wa.me/91XXXXXXXXXX?text=Hi,%20I%20want%20to%20enquire%20about%20makeup%20booking"
+   class="whatsapp-float" target="_blank" rel="noreferrer">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
